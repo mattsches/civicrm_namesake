@@ -1,0 +1,11 @@
+msgid "No contacts found with network score"
+msgstr ""
+
+msgid "Top 10 Contacts by Network Score"
+msgstr ""
+
+msgid "Network Score"
+msgstr ""
+
+msgid "Best-connected Contacts"
+msgstr ""

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<menu>
+  <item>
+    <path>civicrm/networking</path>
+    <page_callback>CRM_Namesake_Page_Networking</page_callback>
+    <title>Networking</title>
+    <access_arguments>access CiviCRM</access_arguments>
+  </item>
+</menu>
